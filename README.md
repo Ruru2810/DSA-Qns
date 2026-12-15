@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/Ruru2810/DSA-Qns/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/Ruru2810/DSA-Qns/tree/main/0011-container-with-most-water/) | Medium |
 | [0035-search-insert-position](https://github.com/Ruru2810/DSA-Qns/tree/main/0035-search-insert-position/) | Easy |
+| [0046-permutations](https://github.com/Ruru2810/DSA-Qns/tree/main/0046-permutations/) | Medium |
 | [0053-maximum-subarray](https://github.com/Ruru2810/DSA-Qns/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/Ruru2810/DSA-Qns/tree/main/0055-jump-game/) | Medium |
 | [0066-plus-one](https://github.com/Ruru2810/DSA-Qns/tree/main/0066-plus-one/) | Easy |
@@ -273,4 +274,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1122-relative-sort-array](https://github.com/Ruru2810/DSA-Qns/tree/main/1122-relative-sort-array/) | Easy |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0046-permutations](https://github.com/Ruru2810/DSA-Qns/tree/main/0046-permutations/) | Medium |
 <!---LeetCode Topics End-->
