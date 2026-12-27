@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Ruru2810/DSA-Qns/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/Ruru2810/DSA-Qns/tree/main/0011-container-with-most-water/) | Medium |
+| [0027-remove-element](https://github.com/Ruru2810/DSA-Qns/tree/main/0027-remove-element/) | Easy |
 | [0035-search-insert-position](https://github.com/Ruru2810/DSA-Qns/tree/main/0035-search-insert-position/) | Easy |
 | [0046-permutations](https://github.com/Ruru2810/DSA-Qns/tree/main/0046-permutations/) | Medium |
 | [0053-maximum-subarray](https://github.com/Ruru2810/DSA-Qns/tree/main/0053-maximum-subarray/) | Medium |
@@ -184,6 +185,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Ruru2810/DSA-Qns/tree/main/0011-container-with-most-water/) | Medium |
+| [0027-remove-element](https://github.com/Ruru2810/DSA-Qns/tree/main/0027-remove-element/) | Easy |
 | [0088-merge-sorted-array](https://github.com/Ruru2810/DSA-Qns/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/Ruru2810/DSA-Qns/tree/main/0125-valid-palindrome/) | Easy |
 | [0189-rotate-array](https://github.com/Ruru2810/DSA-Qns/tree/main/0189-rotate-array/) | Medium |
